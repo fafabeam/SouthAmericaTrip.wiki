@@ -1,1 +1,1 @@
-Welcome to the SouthAmericaTrip wiki!
+[旅遊書](./旅遊書)
