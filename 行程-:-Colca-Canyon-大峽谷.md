@@ -1,4 +1,5 @@
 1. [TRAVEL WITH WINNY](http://www.travelwithwinny.com/zh/colca-canyon-%E5%A4%A7%E5%B3%BD%E8%B0%B7-%E7%A5%95%E9%AD%AF-%E5%AE%89%E5%9C%B0%E6%96%AF/)
+    * 在 Arequipa 阿雷基帕, 訂前往 Colca Canyon 的行程
     * Colca Canyon 大峽谷 (3270公尺深)
     * 四種拜訪 Colca Canyon 大峽谷基本行程
         1. Colca Canyon FULL DAY: 早上清晨三點開始, 晚上六點回到不含食物以及國家公園費用, 價格為 50 sol.
