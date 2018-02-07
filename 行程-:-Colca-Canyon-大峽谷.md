@@ -7,7 +7,7 @@
         3. Colca Canyon 2D/1N Trekking: 早上清晨三點開始, 前往搭乘 Bus Tour 會經過的景點, 之後到達 Colca Canyon 的登山步道往下健行. 晚上會在峽谷待一個晚上, 隔天早上再爬1200公尺的高度上來 (好像健行步道是峽谷中間最高的高度開始). 這樣含兩頓早餐, 一頓午餐跟晚餐價錢為 120 sol.
         4. Colca Canyon 3D/2N Trekking: 基本上行程是跟兩天一夜的健行步道一樣, 不過第二天會在 大峽谷 附近繼續健行, 第三天還是要爬1200公尺的高度上來. 包含三頓早餐, 兩頓午餐跟晚餐, 價錢是每人150 sol.
 
-    * 景點
+    * 景點 (Colca Canyon 2D/1N Bus Tour)
         * Cruz del Condors - 觀看 Andean Condors 安地斯神鷹的地點. 這個景點需要額外付70 sol 的國家公園費用才可以參觀
         * Salinas and Aguada Blanca National Reservation - 看到 Vicuña 小羊駝,
         * Yanque 揚克鎮
