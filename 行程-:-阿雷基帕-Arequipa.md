@@ -1,5 +1,5 @@
 1. [TRAVEL WITH WINNY](http://www.travelwithwinny.com/zh/%E7%A7%98%E9%AD%AF-arequipa-%E9%98%BF%E9%9B%B7%E5%9F%BA%E5%B8%95-%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A2/)
-    * 以白色火山石建造而聞名的世界遺產古城 [Arequipa 阿雷基帕] (http://www.peru.travel/where-to-go/arequipa.aspx)
+    * 以白色火山石建造而聞名的世界遺產古城 [Arequipa 阿雷基帕](http://www.peru.travel/where-to-go/arequipa.aspx)
     * 是這個國家人口第二大城. 這個城市周圍就有80座火山
     * 有 La Ciudad Blanca (白城) 的稱號
     * LAN Airlines 從 Lima 直飛 Arequipa 阿雷基帕
