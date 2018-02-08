@@ -9,3 +9,7 @@
         * Iglesia de la Compania de Jesus 耶穌畫中吃天竺鼠 “最後的晚餐” 的教堂 - 教堂的隔壁是個很美麗的庭院, 附近有咖啡廳以及小商店
         * [Santa Catalina Convent 聖凱瑟琳修道院](http://www.santacatalina.org.pe/) - 門票 40 sol, 封閉了400多年, 佔地大約兩公頃的面積! 裡面有自己的街道, 房子, 墓園, 簡直是城鎮中的小城鎮. 在尖峰時期時, 裡面有450人在裡面居住 (1/3是修女, 其他的是僕人). 而這些修女進了修道院後, 就在也沒出來了. 小至三歲就被送到裡面, 黃昏的時候來這個修道院挺不錯的
         * BMuseum of Andean Sanctuaries 安第斯聖殿博物館 - 門票 20 sol, 冰凍木乃伊
+
+2. [拾拾](https://kwong222kin.pixnet.net/blog/post/448372277-arequipa阿雷基帕去cusco庫斯科) 2016-05
+        * 昨晚乘Tepsa的巴士，開8:30pm，S/60/人，在車站要買稅S/3/人，今早6:30到達
+        * Terminal Terrestre Cusco，出車站右轉過兩條馬路在28 de Julio街乘小巴至Cusco
