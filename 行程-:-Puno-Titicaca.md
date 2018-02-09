@@ -1,0 +1,11 @@
+1. [Elaine Shou](http://elaineshou.pixnet.net/blog/post/407056366)
+    * local tour: All Ways Travel位於Deustua 576的二樓
+    * 造訪Islas Uros漂浮島和Taquile這兩座島的一日遊, 付了一人s/65的一日遊費用
+    * 最受歡迎的餐廳是武器廣場大教堂對面的Mojsa (Lima 635, 2nd floor)
+    * 景點
+        * [Cerro Huajsapata](http://elaineshou.pixnet.net/blog/post/407056366)位在武器廣場西邊400公尺處，步行約10分鐘
+        * [Lake Titicaca](http://elaineshou.pixnet.net/blog/post/407669863)
+        * Islas Uros
+        * Isla Taquile
+
+
