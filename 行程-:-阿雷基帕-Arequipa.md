@@ -11,4 +11,7 @@
         * BMuseum of Andean Sanctuaries 安第斯聖殿博物館 - 門票 20 sol, 冰凍木乃伊
 
 
-    
+2. [一個。旅生](http://agnesiupw.blogspot.hk/2016/10/arequipa-hostel.html) 2016-06
+    * [修道院 Monasterio de Santa Catalina](http://agnesiupw.blogspot.hk/2016/11/arequipa-monasterio-de-santa-catalina.html)
+    * [奢華教堂 Museo de la Catedral de Arequipa](http://agnesiupw.blogspot.hk/2016/12/arequipa-museo-de-la-catedral-de.html)
+
