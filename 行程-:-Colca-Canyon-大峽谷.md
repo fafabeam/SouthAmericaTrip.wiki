@@ -14,3 +14,7 @@
         * 天然火山溫泉水 La Calera Hot Springs
         * Mirador de Los Andes - 最高的海拔地方- 4910公尺
         * Colca Canyon 大峽谷
+
+2. [一個。旅生](http://agnesiupw.blogspot.hk/2016/12/arequipa-colca-canon.html)
+    * 我是為了Colca Canon而來Arequipa！不過最後悔去了的地方倒是這個Colca Canon，悶極了
+    * 
