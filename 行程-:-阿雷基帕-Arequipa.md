@@ -10,6 +10,5 @@
         * [Santa Catalina Convent 聖凱瑟琳修道院](http://www.santacatalina.org.pe/) - 門票 40 sol, 封閉了400多年, 佔地大約兩公頃的面積! 裡面有自己的街道, 房子, 墓園, 簡直是城鎮中的小城鎮. 在尖峰時期時, 裡面有450人在裡面居住 (1/3是修女, 其他的是僕人). 而這些修女進了修道院後, 就在也沒出來了. 小至三歲就被送到裡面, 黃昏的時候來這個修道院挺不錯的
         * BMuseum of Andean Sanctuaries 安第斯聖殿博物館 - 門票 20 sol, 冰凍木乃伊
 
-2. [拾拾](https://kwong222kin.pixnet.net/blog/post/448372277-arequipa阿雷基帕去cusco庫斯科) 2016-05
-    * 昨晚乘Tepsa的巴士，開8:30pm，S/60/人，在車站要買稅S/3/人，今早6:30到達
-    * Terminal Terrestre Cusco，出車站右轉過兩條馬路在28 de Julio街乘小巴至Cusco
+2. [自助旅行愛好者](http://chien77479.pixnet.net/blog/post/343010764-from-lima-to-arequipa--%E5%BE%9E%E5%88%A9%E9%A6%AC%E5%88%B0%E9%98%BF%E9%9B%B7%E5%9F%BA%E5%B8%95%2C%E8%A2%90%E9%AD%AF)
+    
