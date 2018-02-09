@@ -15,3 +15,7 @@
     * [修道院 Monasterio de Santa Catalina](http://agnesiupw.blogspot.hk/2016/11/arequipa-monasterio-de-santa-catalina.html)
     * [奢華教堂 Museo de la Catedral de Arequipa](http://agnesiupw.blogspot.hk/2016/12/arequipa-museo-de-la-catedral-de.html)
 
+3. [Elaine Shou](http://elaineshou.pixnet.net/blog/post/403196707) 2014
+
+4. [愛麗絲旅遊仙境-アリスの旅 (alicetravel)](http://alicetravel1925.pixnet.net/blog/post/328953978-%E9%81%A0%E5%BE%97%E8%A6%81%E5%91%BD%E7%9A%84%E5%9C%8B%E5%AE%B6-%E7%A7%98%E9%AD%AFday4,-%E7%99%BD%E8%89%B2%E5%B1%B1%E5%9F%8E-arequipa-(%E9%98%BF)
+    * (聖卡達利納修女院)[http://alicetravel1925.pixnet.net/blog/post/329038320-%E9%81%A0%E5%BE%97%E8%A6%81%E5%91%BD%E7%9A%84%E5%9C%8B%E5%AE%B6-%E7%A7%98%E9%AD%AFday5-1,-santa-catalina-(%E4%BF%AE%E5%A5%B3]
