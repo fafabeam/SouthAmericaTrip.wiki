@@ -29,8 +29,10 @@
      * 線上購票請到[馬丘比丘門票官方線上購票網站](http://www.machupicchu.gob.pe/)
      * 馬丘比丘每日都有限定人數，若是七八月、特殊連假旺季，或除了馬丘比丘也想爬每日名額更少的Wayna Picchu，則強烈建議提早購票。
      * 線上訂票時要確定參觀日期、姓名、護照號碼等資料。把票列印出來。
+
+2. [馬丘比丘Machu Picchu門票、火車票、交通、巴士、熱水鎮、溫泉、吃、菜市場](http://herstrip.blogspot.hk/2016/06/machu-picchu.html) 2016
    
-2. [攜老扶幼親子旅行日記](http://iamclods.pixnet.net/blog/post/34849864-%5B%E5%BA%AB%E6%96%AF%E7%A7%91%5D%E5%89%8D%E9%80%B2%E9%A6%AC%E4%B8%98%E6%AF%94%E4%B8%98%E5%8D%B0%E5%8A%A0%E5%8F%A4%E9%81%93v.s%E6%90%AD%E7%81%AB%E8%BB%8A%E7%B6%93%E9%A9%97)
+3. [攜老扶幼親子旅行日記](http://iamclods.pixnet.net/blog/post/34849864-%5B%E5%BA%AB%E6%96%AF%E7%A7%91%5D%E5%89%8D%E9%80%B2%E9%A6%AC%E4%B8%98%E6%AF%94%E4%B8%98%E5%8D%B0%E5%8A%A0%E5%8F%A4%E9%81%93v.s%E6%90%AD%E7%81%AB%E8%BB%8A%E7%B6%93%E9%A9%97)
     
 
     
