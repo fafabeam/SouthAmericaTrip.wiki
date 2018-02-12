@@ -24,3 +24,6 @@
 
 5. [晴。旅](http://www.thetravelovers.com/2016/04/arequipa-reality-tour/)
     * 我們參加了一個叫Reality of Arequipa的一日團，帶我們到了Local Market、托兒所、石壙、墳場等等地方去了解當地人的真實日常生活，非常有意義，令Arequipa成為了這個旅行中我最喜愛的城市。
+
+6. [HER - 祕魯 阿雷帕基 Peru Arequipa](http://herstrip.blogspot.hk/2016/07/peru-arequipa.html)
+    
