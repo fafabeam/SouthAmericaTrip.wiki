@@ -1,12 +1,12 @@
-馬丘比丘門票 Machu Picchu
-1. [Ting's Travel & Kitchen](http://wty1205.pixnet.net/blog/post/342042462) 2017-03
+# 馬丘比丘門票 Machu Picchu
+[Ting's Travel & Kitchen](http://wty1205.pixnet.net/blog/post/342042462) 2017-03
      * Machu Picchu ticket S/.152＋credit card fee S/.6.13＝S/.158.13 per person（當時刷卡換算為US$48.67/人）
      * 關於馬丘比丘的門票可以參考這篇[馬丘比丘超完整購票教學](http://boots0905.pixnet.net/blog/post/338326256-%E9%A6%AC%E4%B8%98%E6%AF%94%E4%B8%98%E6%94%BB%E7%95%A5%28%E4%B8%80%29%E8%B3%BC%E7%A5%A8%E8%B6%85%E5%AE%8C%E6%95%B4%E6%95%99%E5%AD%B8%E4%B9%8B--mp%E5%8F%88%E8%A6%81%E6%BC%B2)
      * 線上購票請到[馬丘比丘門票官方線上購票網站](http://www.machupicchu.gob.pe/)
      * 馬丘比丘每日都有限定人數，若是七八月、特殊連假旺季，或除了馬丘比丘也想爬每日名額更少的Wayna Picchu，則強烈建議提早購票。
      * 線上訂票時要確定參觀日期、姓名、護照號碼等資料。把票列印出來。
 
-
+# 行程
 1. [TRAVEL WITH WINNY](http://www.travelwithwinny.com/zh/inca-trail-%E5%8D%B0%E5%8A%A0%E5%8F%A4%E9%81%93-%E9%A6%AC%E4%B8%98%E6%AF%94%E4%B8%98-machu-picchu/)
     * 直接火車:  Cusco (火車 2hrs) Ollantaytambo 鎮 (火車 2hrs) Aguas Calientes village 熱水鎮 (公車 30min) 馬丘比丘
     * 健行步道: Inca Trail 印加古道(4D3N)
