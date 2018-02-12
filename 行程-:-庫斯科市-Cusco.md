@@ -8,6 +8,7 @@
 2. [愛麗絲旅遊仙境-アリスの旅 (alicetravel](http://alicetravel1925.pixnet.net/blog/post/330187962-%E9%81%A0%E5%BE%97%E8%A6%81%E5%91%BD%E7%9A%84%E5%9C%8B%E5%AE%B6-%E7%A7%98%E9%AD%AFday9-2,-cusco%E5%9B%9B%E5%A4%A7%E9%81%BA%E8%B7%A1%E5%92%8C%E5%B8%82)
     * 庫斯科四大遺址分別是: Tambomachay, Puka Pukara, Q'enqo, Saqsayhuaman
     * 12角石
-    * 
+    
+3. [HER - 祕魯庫斯科Peru Cusco](http://herstrip.blogspot.hk/2016/06/peru-cusco.html) 
 
         
