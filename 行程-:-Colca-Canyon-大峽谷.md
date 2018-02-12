@@ -21,3 +21,8 @@
 3. [elaineshou day1](http://elaineshou.pixnet.net/blog/post/406032970) 2014, [elaineshou day2](http://elaineshou.pixnet.net/blog/post/406667701)
     * 雖然我們從到Arequipa前就有開始服用避免高山症的藥，還是很謹慎小心，希望完全不要有症狀，以免被高山症破壞遊玩的興致。車子開了一段，導遊就教我們拿6-8片葉子 + 一小塊黑色的activator(催化劑)，一起放入口中，慢慢咀嚼。頓時覺得自己很像吃油加利樹葉的無尾熊XD
     * 當初看旅行社的圖沒有料到民宿會這麼簡陋，但是兩天一夜的行程s/70實在也沒得挑，如果想住舒服一些，還是建議選高級
+
+4. [晴。旅](http://www.thetravelovers.com/2016/03/colca-canyon/)
+    * 遊客都為賞「鷹」而來
+    * 觀看安第斯神鷹翱翔的最佳時間是早上，然而上山路途遙遠，由Arequipa出發的話最快都要大約3-4小時才可以到達Colca Canyon附近，所以很多旅行團都會選擇在凌晨兩、三點起程，先到峽谷附近的小鎮Chivay吃早餐，然後再向Cruz del Condor出發，一般在九時左右會到達Cruz del Condor觀賞神鷹。如果時間充足，建議早一晚先到Chivay住宿一宵，翌日約七、八時出發，會比較輕鬆。
+    * 當晚入住Casa Andina Classic Colca，是當地有名的連鎖酒店品牌，裝潢和設施都非常令人滿意，房間內竟然有電暖氈，超級貼心！
