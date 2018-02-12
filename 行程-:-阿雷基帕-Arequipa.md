@@ -21,3 +21,6 @@
 4. [愛麗絲旅遊仙境-アリスの旅 (alicetravel)](http://alicetravel1925.pixnet.net/blog/post/328953978-%E9%81%A0%E5%BE%97%E8%A6%81%E5%91%BD%E7%9A%84%E5%9C%8B%E5%AE%B6-%E7%A7%98%E9%AD%AFday4,-%E7%99%BD%E8%89%B2%E5%B1%B1%E5%9F%8E-arequipa-(%E9%98%BF))
     * [聖卡達利納修女院](http://alicetravel1925.pixnet.net/blog/post/329038320-%E9%81%A0%E5%BE%97%E8%A6%81%E5%91%BD%E7%9A%84%E5%9C%8B%E5%AE%B6-%E7%A7%98%E9%AD%AFday5-1,-santa-catalina-(%E4%BF%AE%E5%A5%B3))
     * [Mirador de Yanahuara」(亞納華拉觀景台）](http://alicetravel1925.pixnet.net/blog/post/329160207-%E9%81%A0%E5%BE%97%E8%A6%81%E5%91%BD%E7%9A%84%E5%9C%8B%E5%AE%B6-%E7%A7%98%E9%AD%AFday5-2,-barrio-san-lazaro-%EF%BC%86mir)
+
+5. [晴。旅](http://www.thetravelovers.com/2016/04/arequipa-reality-tour/)
+    * 我們參加了一個叫Reality of Arequipa的一日團，帶我們到了Local Market、托兒所、石壙、墳場等等地方去了解當地人的真實日常生活，非常有意義，令Arequipa成為了這個旅行中我最喜愛的城市。
