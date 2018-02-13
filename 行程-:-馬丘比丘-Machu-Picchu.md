@@ -23,6 +23,8 @@
 
 6. [攜老扶幼親子旅行日記](http://iamclods.pixnet.net/blog/post/34849864-%5B%E5%BA%AB%E6%96%AF%E7%A7%91%5D%E5%89%8D%E9%80%B2%E9%A6%AC%E4%B8%98%E6%AF%94%E4%B8%98%E5%8D%B0%E5%8A%A0%E5%8F%A4%E9%81%93v.s%E6%90%AD%E7%81%AB%E8%BB%8A%E7%B6%93%E9%A9%97)
 
+6. [Busy Holiday](http://bzkit.bzworker.com/?p=1770)
+
 
 # 馬丘比丘門票 Machu Picchu
 1. [Ting's Travel & Kitchen](http://wty1205.pixnet.net/blog/post/342042462) 2017-03
