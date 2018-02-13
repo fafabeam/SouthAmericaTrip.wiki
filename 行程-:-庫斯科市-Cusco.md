@@ -11,4 +11,6 @@
     
 3. [HER - 祕魯庫斯科Peru Cusco](http://herstrip.blogspot.hk/2016/06/peru-cusco.html) 
 
-        
+4. [Busy Holiday](http://bzkit.bzworker.com/?p=1822) 2013
+    * Temple of Sun (Koricancha) 和Local Market (San Pedro Market)
+    * 在馬丘比丘火車上野人兄極力推薦的Local market – SAN PEDRO, 在武器廣場找到Mantas街道一直走(Marquez->Santa Clara)就對, 別忘了講價, 一般都可以講到減20%-50%, 但最好有心買才講價, 不要講完一大輪其實唔想買玩人啦~
