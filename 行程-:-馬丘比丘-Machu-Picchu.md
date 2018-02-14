@@ -23,8 +23,16 @@
 
 6. [攜老扶幼親子旅行日記](http://iamclods.pixnet.net/blog/post/34849864-%5B%E5%BA%AB%E6%96%AF%E7%A7%91%5D%E5%89%8D%E9%80%B2%E9%A6%AC%E4%B8%98%E6%AF%94%E4%B8%98%E5%8D%B0%E5%8A%A0%E5%8F%A4%E9%81%93v.s%E6%90%AD%E7%81%AB%E8%BB%8A%E7%B6%93%E9%A9%97)
 
-6. [Busy Holiday](http://bzkit.bzworker.com/?p=1770)
+7. [Busy Holiday](http://bzkit.bzworker.com/?p=1770)
 
+8. [馬丘比丘參觀規定更改](https://zh-tw.facebook.com/permalink.php?story_fbid=1432761446787541&id=154063021324063)
+    * 馬丘比丘參觀規定將從今年7月1日更改，分為早上、下午兩個參觀時段，時間到強制離場；需有官方導遊陪同，並在劃定路線內參觀。
+    * 入場時段拆分為 6:00~12:00；12:00~17:30兩場。只能按規定時間入場且時間到強制離場，不可重複入場。
+    * 必須由官方導遊陪同參觀（一個導遊最多可帶16人）
+    * 訂出3條明確的觀光線路，並以繩子圈出路徑
+    * Huayna Picchu新制是7:00~8:00 // 10:00~11:00 限額250人，兩個入場時段，逛一圈約3~4小時。
+    * Machu Picchu Mountain則是7:00~8:00 // 9:00~10:00兩個入場時段，限額400人，走一圈約4hr，最晚15:00前離場。
+    * 若想在馬丘比丘盡可能待久一點，就目前的規定看來，買Machu Picchu＋Machu Picchu Mountain的聯票是最能將票面價值最大化的方法。上午6點入園參觀後，在上午10點前通過Machu Picchu Mountain步道檢查哨，健行4個小時爬完山，在下午3點步道清場時離開，假如不會直接被引導出場，應該還有機會回園區待一下。
 
 # 馬丘比丘門票 Machu Picchu
 1. [Ting's Travel & Kitchen](http://wty1205.pixnet.net/blog/post/342042462) 2017-03
