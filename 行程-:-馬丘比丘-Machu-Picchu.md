@@ -36,6 +36,8 @@
 
 2. [HER - 如何購買馬丘比丘Machu Picchu門票?](http://herstrip.blogspot.hk/2016/05/machu-picchu.html)
    
+3. [雜記本 - 【2016南美大遠征-秘魯】馬丘比丘行前準備：門票／PeruRail火車票／熱水鎮住宿](http://blueribbon.pixnet.net/blog/post/44052451-%E3%80%902016%E5%8D%97%E7%BE%8E%E5%A4%A7%E9%81%A0%E5%BE%81-%E7%A7%98%E9%AD%AF%E3%80%91%E9%A6%AC%E4%B8%98%E6%AF%94%E4%B8%98%E8%A1%8C%E5%89%8D%E6%BA%96%E5%82%99%EF%BC%9A) 2016
+
 3. [攜老扶幼親子旅行日記](http://iamclods.pixnet.net/blog/post/34849864-%5B%E5%BA%AB%E6%96%AF%E7%A7%91%5D%E5%89%8D%E9%80%B2%E9%A6%AC%E4%B8%98%E6%AF%94%E4%B8%98%E5%8D%B0%E5%8A%A0%E5%8F%A4%E9%81%93v.s%E6%90%AD%E7%81%AB%E8%BB%8A%E7%B6%93%E9%A9%97)
     
 
