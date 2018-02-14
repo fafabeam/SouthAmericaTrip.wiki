@@ -34,6 +34,8 @@
     * Machu Picchu Mountain則是7:00-8:00 // 9:00-10:00兩個入場時段，限額400人，走一圈約4hr，最晚15:00前離場。
     * 若想在馬丘比丘盡可能待久一點，就目前的規定看來，買Machu Picchu＋Machu Picchu Mountain的聯票是最能將票面價值最大化的方法。上午6點入園參觀後，在上午10點前通過Machu Picchu Mountain步道檢查哨，健行4個小時爬完山，在下午3點步道清場時離開，假如不會直接被引導出場，應該還有機會回園區待一下。
 
+9. [馬丘比丘參觀新規範將於2017年7月1號正式上路](http://www.peru.org.tw/zh/bbs/board.php?bo_table=news&wr_id=71)
+
 # 馬丘比丘門票 Machu Picchu
 1. [Ting's Travel & Kitchen](http://wty1205.pixnet.net/blog/post/342042462) 2017-03
      * Machu Picchu ticket S/.152＋credit card fee S/.6.13＝S/.158.13 per person（當時刷卡換算為US$48.67/人）
