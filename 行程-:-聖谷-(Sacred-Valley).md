@@ -1,4 +1,4 @@
-1. [愛麗絲旅遊仙境-アリスの旅 (alicetravel)](http://alicetravel1925.pixnet.net/blog/post/330583226-%E9%81%A0%E5%BE%97%E8%A6%81%E5%91%BD%E7%9A%84%E5%9C%8B%E5%AE%B6-%E7%A7%98%E9%AD%AFday10,-%E8%81%96%E8%B0%B7%E6%9D%B1%E7%B7%9A-(pisaq-ollan) 2016
+1. [愛麗絲旅遊仙境-アリスの旅 (alicetravel)](http://alicetravel1925.pixnet.net/blog/post/330583226-%E9%81%A0%E5%BE%97%E8%A6%81%E5%91%BD%E7%9A%84%E5%9C%8B%E5%AE%B6-%E7%A7%98%E9%AD%AFday10,-%E8%81%96%E8%B0%B7%E6%9D%B1%E7%B7%9A-(pisaq-ollan)) 2016
     * Sacred Valley 廣泛地包括 Calca, Lamay, Pisac, Ollantaytambo之間的土地, 當中有不少印加遺址及村落, 印加及之前的文明之所以喜歡在此聚居, 完全是因為它豐饒的資源及雨水充沛的氣候很適宜耕作, 事實上, Sacred Valley 自十四世紀以來一直是秘魯北面一個很重要的玉米種植區。參觀 Sacred Valley是前往Machu Picchu前最熱門的行程, Cusco市內的旅行社都有提供旅行團或自助包車服務, 行程由Cusco出發先往Pisac 聞名的市集, 在Urubamba午飯, 再到 Ollantaytambo, 最後前往Chinchero, 然後返回Cusco。而在當天或隔日要坐火車到Machu Picchu (馬丘比丘) 的入口小鎮Aqua Calientes (熱水鎮)的人，一般會在Ollantaytambo脫隊。
     * 行程分成東線或西線, 而我們走的路線是紅色字體, 如下; 今天參觀Pisaq (皮薩克) 及Ollantaytambo (奧陽岱坦博) 的遺址後, 再從O鎮搭火車到Aquas Calientes (熱水鎮) 。
         * 東線: Cusco --> Pisaq (皮薩克) --> Claca --> Urbamba (烏魯班巴) --> Ollantaytamboo(奧陽岱坦博) or Chinchero (琴切羅)
